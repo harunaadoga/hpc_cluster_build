@@ -1,4 +1,7 @@
 # Open-source HPC Cluster Build
+
+> **This was my 2023 design.** I've since built it for real, with OpenTofu, Ansible, Slurm and Nagios: [platform-engineering-lab](https://github.com/harunaadoga/platform-engineering-lab)
+
 ![Cluster Topology](https://github.com/harunaadoga/hpc_cluster_build/blob/main/Cluster-Topology.jpg)
 This project aims to design an open-source high-performance computing (HPC) cluster that can be used for scientific computing, data analysis, and machine learning tasks. The cluster is based on open-source software and hardware components, and is designed to be scalable, efficient, and easy to manage.
 Key Components of the Cluster:
